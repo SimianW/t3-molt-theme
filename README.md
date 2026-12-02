@@ -1,6 +1,6 @@
 # Molt
 
-A warm theme for [T3 Code](https://github.com/pingdotgg/t3code). It has a terracotta accent, a cream light mode and a charcoal dark mode.
+A warm, Claude-inspired theme for [T3 Code](https://github.com/pingdotgg/t3code): terracotta accents, a cream light mode and a charcoal dark mode. Molt reshapes the composer and tidies the thread sidebar, so T3 Code feels as calm as Claude.
 
 Molt grew out of [T3 Clawd](https://github.com/rohit3a/t3-clawd) by [@rohit3a](https://x.com/rohit3a). It reworks the original's surfaces, composer, banners and layering, much as a crab sheds its shell and grows a new one.
 
